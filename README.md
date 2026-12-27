@@ -1,5 +1,3 @@
-# FReelance-website-I.T-Support
-Creating my own path in my I.t journey
 # Yaw Owusu-Manu — IT Support & Network Services
 
 A responsive, static website for freelance IT support and network services in the Bronx, Manhattan, Brooklyn, and Queens.
